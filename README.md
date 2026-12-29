@@ -1,4 +1,4 @@
-# Headphone Mileage 官网
+# HeadphoneMile 官网
 
 静态网站包含英文产品首页、隐私政策和 GitHub Pages 部署工作流。无需安装依赖。
 
